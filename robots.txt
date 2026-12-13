@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mubashirbigboy000-ai.github.io/monal-pizza-redesign/sitemap.xml
